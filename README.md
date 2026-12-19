@@ -16,7 +16,7 @@ Calc Flow is a Python calculation library for Arrow tables and stateful streams.
 
 * [Finance-Python](https://github.com/alpha-miner/Finance-Python) (**Deprecated**)
 
-For new development, use [calc-flow-python](https://pypi.org/project/calc-flow-python/).
+For new development, use [Calc Flow](https://github.com/wegamekinglc/calc-flow).
 
 #### 2. *Derivatives Pricing Library*
 
