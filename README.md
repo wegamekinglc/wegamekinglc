@@ -6,17 +6,17 @@ I am currently actively working on the following projects:
 
 #### 1. *Quantinative Equity Portfolio Management*
 
-* [Finance-Python](https://github.com/alpha-miner/Finance-Python)
+* [Calc Flow](https://github.com/wegamekinglc/calc-flow)
 
-Python tools for Finance with the functionality of indicator calculation, business day calculation and so on.
+Calc Flow is a Python calculation library for Arrow tables and stateful streams. It combines typed expressions, SQL, and reusable Python functions in batch and streaming pipelines, backed by a Rust runtime for Apache DataFusion execution, graph compilation, state management, checkpointing, and recovery.
+
+* [Finance-Python](https://github.com/alpha-miner/Finance-Python) (**Deprecated**)
+
+For new development, use [calc-flow-python](https://pypi.org/project/calc-flow-python/).
 
 * [Alpha-Mind](https://github.com/alpha-miner/alpha-mind)
 
 Quantitative security portfolio analysis. The analysis pipeline including data storage abstraction, alpha calculation, ML based alpha combining and portfolio optimization.
-
-* [Portfolio-Optimizer](https://github.com/alpha-miner/portfolio-optimizer)
-
-A library for portfolio optimization algorithms with python interface.
 
 #### 2. *Derivatives Pricing Library*
 
@@ -33,10 +33,6 @@ An experimental project to benchmark the performance between [**DAL**](https://g
 Portfolio management web UI for the DAL quantitative finance library (FastAPI + React), powered by the dal-python PyPI package.
 
 #### 3. *Micro-batch & Streaming Calculation Engine*
-
-* [Calc Flow](https://github.com/wegamekinglc/calc-flow)
-
-Calc Flow is a Python calculation library for Arrow tables and stateful streams. It combines typed expressions, SQL, and reusable Python functions in batch and streaming pipelines, backed by a Rust runtime for Apache DataFusion execution, graph compilation, state management, checkpointing, and recovery.
 
 * [Calc Flow Studio](https://github.com/wegamekinglc/calc-flow-studio)
 
